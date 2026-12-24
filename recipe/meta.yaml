@@ -3,7 +3,7 @@
 
 package:
   name: r-arrangements
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: db564c30dcd42b36f3098a2dd522bbdea239213a5c42fa3a9a48453fce72780e
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
